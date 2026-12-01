@@ -2,11 +2,13 @@
   "name": "LibreTV 双源合集",
   "version": 2,
   "snapshotDate": "2026-10-15",
-  "preparedDate": "2026-10-18",
+  "preparedDate": "2026-12-01",
   "upstreamCommits": {
     "LibreTV": "a24ad336a3f7c8a16ca93d1f1198e08ac6b7e943",
     "tv-sources": "747e102e5ef36726fc78ba33ccd73b1d4b21b97d",
-    "LibreTV-api-source": "bc9d43b08da0b22e01c67264b323ebf1930a1b97"
+    "LibreTV-api-source": "bc9d43b08da0b22e01c67264b323ebf1930a1b97",
+    "erxuw196/libretv-sources": "56a71739c1d844f17c3987fa75b8d8cce7817ee9",
+    "smallmain/moontv-aggr-config": "328553c0bb12390cd6f9901e410cc670ba564f3e"
   },
   "sources": [
     {
@@ -83,8 +85,7 @@
     },
     {
       "name": "🎬暴风资源",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzy.tv",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -213,8 +214,8 @@
       "isAdult": false
     },
     {
-      "name": "非凡",
-      "url": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "name": "非凡资源（备用）",
+      "url": "https://ffzy5.tv/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -230,6 +231,16 @@
     {
       "name": "最大",
       "url": "http://zuidazy.me/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "isAdult": false
+    },
+    {
+      "name": "麒麟资源",
+      "url": "https://www.qlys.cc/api.php/provide/vod",
       "isAdult": false
     }
   ],
